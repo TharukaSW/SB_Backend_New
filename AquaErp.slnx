@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AquaErp.Api/AquaErp.Api.csproj" />
+    <Project Path="src/AquaErp.Application/AquaErp.Application.csproj" />
+    <Project Path="src/AquaErp.Domain/AquaErp.Domain.csproj" />
+    <Project Path="src/AquaErp.Infrastructure/AquaErp.Infrastructure.csproj" />
+  </Folder>
+</Solution>

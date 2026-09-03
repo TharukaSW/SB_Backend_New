@@ -1,0 +1,17 @@
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Infrastructure.deps.json
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Infrastructure.dll
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Infrastructure.pdb
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Application.dll
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Domain.dll
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Application.pdb
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Domain.pdb
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.csproj.AssemblyReference.cache
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.AssemblyInfoInputs.cache
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.AssemblyInfo.cs
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.csproj.CoreCompileInputs.cache
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp..3AF1E362.Up2Date
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.dll
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\refint\AquaErp.Infrastructure.dll
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.pdb
+E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\ref\AquaErp.Infrastructure.dll
