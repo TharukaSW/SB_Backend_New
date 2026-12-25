@@ -20,6 +20,11 @@ builder.Services.AddControllers()
         // numbers the database stores, and nulls are dropped to keep payloads small.
         options.JsonSerializerOptions.DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull;
         options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
+
+        // Audit timestamps are stored in UTC; send them with their zone so browsers east or
+        // west of UTC show the right time. See UtcTimestampJson for why only those.
+        options.JsonSerializerOptions.TypeInfoResolver = new System.Text.Json.Serialization.Metadata
+            .DefaultJsonTypeInfoResolver { Modifiers = { UtcTimestampJson.Apply } };
     });
 
 builder.Services.AddApplication();

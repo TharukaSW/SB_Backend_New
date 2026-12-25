@@ -13,3 +13,19 @@ E:\ERP Solution\New System\backend\src\AquaErp.Application\obj\Debug\net10.0\Aqu
 E:\ERP Solution\New System\backend\src\AquaErp.Application\obj\Debug\net10.0\refint\AquaErp.Application.dll
 E:\ERP Solution\New System\backend\src\AquaErp.Application\obj\Debug\net10.0\AquaErp.Application.pdb
 E:\ERP Solution\New System\backend\src\AquaErp.Application\obj\Debug\net10.0\ref\AquaErp.Application.dll
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\bin\Debug\net10.0\AquaErp.Application.deps.json
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\bin\Debug\net10.0\AquaErp.Application.dll
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\bin\Debug\net10.0\AquaErp.Application.pdb
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\bin\Debug\net10.0\AquaErp.Domain.dll
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\bin\Debug\net10.0\AquaErp.Domain.pdb
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\obj\Debug\net10.0\AquaErp.Application.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\obj\Debug\net10.0\AquaErp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\obj\Debug\net10.0\AquaErp.Application.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\obj\Debug\net10.0\AquaErp.Application.AssemblyInfo.cs
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\obj\Debug\net10.0\AquaErp.Application.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\obj\Debug\net10.0\AquaErp.Application.sourcelink.json
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\obj\Debug\net10.0\AquaErp..963DBAFA.Up2Date
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\obj\Debug\net10.0\AquaErp.Application.dll
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\obj\Debug\net10.0\refint\AquaErp.Application.dll
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\obj\Debug\net10.0\AquaErp.Application.pdb
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Application\obj\Debug\net10.0\ref\AquaErp.Application.dll

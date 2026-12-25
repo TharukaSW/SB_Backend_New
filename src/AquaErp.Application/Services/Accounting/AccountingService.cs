@@ -372,7 +372,17 @@ public sealed class GlMappingService(
 
     /// <summary>Turns PascalCase slot names into readable labels for the setup screen and errors.</summary>
     private static string Humanise(string name)
-        => string.Concat(name.Select((c, i) => i > 0 && char.IsUpper(c) ? " " + c : c.ToString()));
+    {
+        var words = string.Concat(name.Select((c, i) => i > 0 && char.IsUpper(c) ? " " + c : c.ToString()))
+            .Split(' ', StringSplitOptions.RemoveEmptyEntries);
+
+        // Enum names are PascalCase, so an acronym arrives as "Grn" or "Po". Users know these as
+        // GRN and PO, and that is how every printed document spells them.
+        return string.Join(' ', words.Select(word => Acronyms.Contains(word) ? word.ToUpperInvariant() : word));
+    }
+
+    private static readonly HashSet<string> Acronyms =
+        new(StringComparer.OrdinalIgnoreCase) { "Grn", "Po", "Gl", "Bom", "Vat", "Epf", "Etf" };
 }
 
 public sealed class FiscalPeriodService(

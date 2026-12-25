@@ -200,13 +200,13 @@ public sealed class DashboardService(
         if (lowStock > 0)
         {
             alerts.Add(new DashboardAlertDto("warning", "Low stock",
-                $"{lowStock} items are at or below their reorder level.", "/inventory/balances"));
+                $"{Count(lowStock, "item is", "items are")} at or below the reorder level.", "/inventory/balances"));
         }
 
         if (pendingApprovals > 0)
         {
             alerts.Add(new DashboardAlertDto("info", "Awaiting your approval",
-                $"{pendingApprovals} documents are waiting on you.", "/approvals"));
+                $"{Count(pendingApprovals, "document is", "documents are")} waiting on you.", "/approvals"));
         }
 
         // An unmapped slot means some document type will fail to post; surface it before it does.
@@ -214,7 +214,7 @@ public sealed class DashboardService(
         if (unmapped > 0)
         {
             alerts.Add(new DashboardAlertDto("error", "Incomplete general ledger mapping",
-                $"{unmapped} posting slots have no account. Documents using them cannot post.",
+                $"{Count(unmapped, "posting slot has", "posting slots have")} no account. Documents using them cannot post.",
                 "/accounting/gl-mapping"));
         }
 
@@ -227,11 +227,15 @@ public sealed class DashboardService(
         if (overdueInvoices > 0)
         {
             alerts.Add(new DashboardAlertDto("warning", "Overdue invoices",
-                $"{overdueInvoices} invoices are past their due date.", "/finance/invoices"));
+                $"{Count(overdueInvoices, "invoice is", "invoices are")} past the due date.", "/finance/invoices"));
         }
 
         return alerts;
     }
+
+    /// <summary>"1 document is" rather than "1 documents are".</summary>
+    private static string Count(int count, string singular, string plural)
+        => $"{count} {(count == 1 ? singular : plural)}";
 
     private static decimal Round(decimal value) => Math.Round(value, 2, MidpointRounding.AwayFromZero);
 }

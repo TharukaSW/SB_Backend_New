@@ -15,3 +15,21 @@ E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\
 E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\refint\AquaErp.Infrastructure.dll
 E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.pdb
 E:\ERP Solution\New System\backend\src\AquaErp.Infrastructure\obj\Debug\net10.0\ref\AquaErp.Infrastructure.dll
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Infrastructure.deps.json
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Infrastructure.dll
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Infrastructure.pdb
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Application.dll
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Domain.dll
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Application.pdb
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\bin\Debug\net10.0\AquaErp.Domain.pdb
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.AssemblyInfo.cs
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.sourcelink.json
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp..3AF1E362.Up2Date
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.dll
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\obj\Debug\net10.0\refint\AquaErp.Infrastructure.dll
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\obj\Debug\net10.0\AquaErp.Infrastructure.pdb
+C:\Users\User\Desktop\Dew\SB_Backend_New\src\AquaErp.Infrastructure\obj\Debug\net10.0\ref\AquaErp.Infrastructure.dll

@@ -2031,28 +2031,25 @@
   "packageFolders": {
     "C:\\Users\\User\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {},
-    "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\": {},
     "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\ERP Solution\\New System\\backend\\src\\AquaErp.Infrastructure\\AquaErp.Infrastructure.csproj",
+      "projectUniqueName": "C:\\Users\\User\\Desktop\\Dew\\SB_Backend_New\\src\\AquaErp.Infrastructure\\AquaErp.Infrastructure.csproj",
       "projectName": "AquaErp.Infrastructure",
-      "projectPath": "E:\\ERP Solution\\New System\\backend\\src\\AquaErp.Infrastructure\\AquaErp.Infrastructure.csproj",
+      "projectPath": "C:\\Users\\User\\Desktop\\Dew\\SB_Backend_New\\src\\AquaErp.Infrastructure\\AquaErp.Infrastructure.csproj",
       "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-      "outputPath": "E:\\ERP Solution\\New System\\backend\\src\\AquaErp.Infrastructure\\obj\\",
+      "outputPath": "C:\\Users\\User\\Desktop\\Dew\\SB_Backend_New\\src\\AquaErp.Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
-        "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\",
         "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
       ],
       "configFilePaths": [
         "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -2067,8 +2064,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "E:\\ERP Solution\\New System\\backend\\src\\AquaErp.Application\\AquaErp.Application.csproj": {
-              "projectPath": "E:\\ERP Solution\\New System\\backend\\src\\AquaErp.Application\\AquaErp.Application.csproj"
+            "C:\\Users\\User\\Desktop\\Dew\\SB_Backend_New\\src\\AquaErp.Application\\AquaErp.Application.csproj": {
+              "projectPath": "C:\\Users\\User\\Desktop\\Dew\\SB_Backend_New\\src\\AquaErp.Application\\AquaErp.Application.csproj"
             }
           }
         }
@@ -2083,7 +2080,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.300"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
@@ -2135,7 +2132,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -2412,5 +2409,27 @@
         }
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'System.Security.Cryptography.Pkcs' 9.0.11 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7",
+      "libraryId": "System.Security.Cryptography.Pkcs",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'System.Security.Cryptography.Pkcs' 9.0.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx",
+      "libraryId": "System.Security.Cryptography.Pkcs",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }
